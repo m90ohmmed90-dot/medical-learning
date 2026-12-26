@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <!-- يجعل الصفحة مناسبة لشاشة الهاتف -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medical Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Medical Learning</h1>
+    <button id="langBtn" type="button">العربية</button>
+  </header>
+
+  <nav>
+    <button type="button" class="tab active" data-page="terms" data-en="Terms" data-ar="المصطلحات">Terms</button>
+    <button type="button" class="tab" data-page="systems" data-en="Body Systems" data-ar="أجهزة الجسم">Body Systems</button>
+    <button type="button" class="tab" data-page="quiz" data-en="Quiz" data-ar="اختبار">Quiz</button>
+  </nav>
+
+  <main>
+    <section id="terms" class="page">
+      <h2 data-en="Medical Terms" data-ar="المصطلحات الطبية">Medical Terms</h2>
+      <input id="search" type="search" aria-label="Search" placeholder="Search...">
+      <div id="termList" class="cards"></div>
+    </section>
+
+    <section id="systems" class="page" hidden>
+      <h2 data-en="Human Body Systems" data-ar="أجهزة جسم الإنسان">Human Body Systems</h2>
+      <div id="systemList"></div>
+    </section>
+
+    <section id="quiz" class="page" hidden>
+      <h2 data-en="Short Quiz" data-ar="اختبار قصير">Short Quiz</h2>
+      <div id="quizBox" class="card"></div>
+    </section>
+  </main>
+
+  <footer data-en="For learning only, not for medical advice." data-ar="للتعليم فقط، وليس للاستشارة الطبية.">For learning only, not for medical advice.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
